@@ -17,11 +17,51 @@ LIMITACIONES:
 
 ## Mockups (deseados)
 ### Grupos
-#### Página para crear un nuevo grupo
-![Main Group](https://lh4.googleusercontent.com/u02-y4Cio4eAgfR_ei-hIPNOBtKoszJ8en3asi-uPR9hDzyiWklg5zFfl72sa7MjSDD8NcDA=w1366-h638-rw "Página principal")
+#### Crear un nuevo grupo
+![Main Group](https://lh4.googleusercontent.com/J8HM2o0gnUag6jDEeT--Um3YCRZgkl2ZyWzLca2sFMFaPsRBADeD9KAXLZjJe-VjaIgjr1F2QUOaYpA=w1366-h638 "Página principal")
 ##### Crear usuario
-Página para tras hacer clic en el botón agregar (el que tiene el ícono + )
-![Main Group](https://lh4.googleusercontent.com/NQojJfpvjb47PlD9eR85vmUCOi3CnUPUpTncDHIxm7r8akOn1cNFVMPXfXuQNCit9GFSESMXqXGASzw=w1366-h638-rw "Modal para crear un usuario")
+- Página para tras hacer clic en el botón agregar (el que tiene el ícono + )
+![Main Group](https://lh4.googleusercontent.com/aGg38oZOJaamHo3lb3vV-YWvEnXmoL0SJP0hAiDGkFDRNa0lXvn3v72FaeVeCMxKMLq2Pn-r52EoE28=w1366-h638 "Modal para crear un usuario")
 ##### Seleccionar usuario
-Página para tras hacer clic en el botón agregar (el que tiene el ícono + )
-![Main Group](https://lh6.googleusercontent.com/HjCWTAmQzkRcqrjWupCo5Zwl_ZunSe6wD_3P9vlKEXWcLekggKV1Qezyoe9qANwhtggRQHKplq_8rU8=w1366-h638-rw "Modal para seleccionar a un usuario")
+- Página para tras hacer clic en el botón agregar (el que tiene el ícono + )
+![Main Group](https://lh6.googleusercontent.com/6C38ZTQTvTbEYP2_KNput1241JfH8a-4bUw2epBZodBpDuZeXNq5ea02jWEywI5VOZ_o75kaNEot8Ts=w1366-h638 "Modal para seleccionar a un usuario")
+
+## Modelos (por ahora)
+### Module
+```javascript
+  Module: {
+    _id: Number,
+    name: String,
+    description: String,
+    permissions: [permissionId: ObjectId]
+  }
+```
+### Permission
+```javascript
+  Module: {
+    _id: Number,
+    permissionId: String, // Este vamos a usar (module.action) @ejemplo('employee.create')
+    label: String, // de 30 caracteres máximo
+    description: String // de 150 caracteres máximo
+  }
+```
+### Group
+```javascript
+  Module: {
+    _id: Number,
+    name: String,
+    description: String,
+    permmisions: [
+      {moduleId: ObjectId, permissionId: Objectid}
+    ]
+  }
+```
+### Employee
+```javascript
+  Employee: {
+    name: String,
+    lastname: String,
+    // Otros atributos aún por definir...
+    userId: ObjectId
+  }
+```
