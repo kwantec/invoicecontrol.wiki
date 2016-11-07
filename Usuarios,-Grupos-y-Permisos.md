@@ -18,13 +18,13 @@ LIMITACIONES:
 ## Mockups (deseados)
 ### Grupos
 #### Crear un nuevo grupo
-![Main Group](https://lh4.googleusercontent.com/J8HM2o0gnUag6jDEeT--Um3YCRZgkl2ZyWzLca2sFMFaPsRBADeD9KAXLZjJe-VjaIgjr1F2QUOaYpA=w1366-h638 "Página principal")
+![Main Group](https://s12.postimg.org/i6o2vr3y5/group_Main.png "Página principal")
 ##### Crear usuario
 - Página para tras hacer clic en el botón agregar (el que tiene el ícono + )
-![Main Group](https://lh4.googleusercontent.com/aGg38oZOJaamHo3lb3vV-YWvEnXmoL0SJP0hAiDGkFDRNa0lXvn3v72FaeVeCMxKMLq2Pn-r52EoE28=w1366-h638 "Modal para crear un usuario")
+![Main Group](https://s11.postimg.org/7noooq4b7/create_User_From_Group.png "Modal para crear un usuario")
 ##### Seleccionar usuario
 - Página para tras hacer clic en el botón agregar (el que tiene el ícono + )
-![Main Group](https://lh6.googleusercontent.com/6C38ZTQTvTbEYP2_KNput1241JfH8a-4bUw2epBZodBpDuZeXNq5ea02jWEywI5VOZ_o75kaNEot8Ts=w1366-h638 "Modal para seleccionar a un usuario")
+![Main Group](https://s3.postimg.org/tdifig4ur/select_User_From_Group.png "Modal para seleccionar a un usuario")
 
 ## Modelos (por ahora)
 ### Module
