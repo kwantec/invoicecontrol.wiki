@@ -55,9 +55,9 @@ Timesheet
 
 Mockups
 
-Logs
+### Logs
 ![](https://s17.postimg.org/ir587c5hb/FullSizeRender_2.jpg)
 
-Timesheet
-![](https://postimg.org/image/wjjn2yw8r/][img]https://s17.postimg.org/wjjn2yw8r/Full_Size_Render_3.jpg)
-![](https://postimg.org/image/mxq2mo52z/][img]https://s17.postimg.org/mxq2mo52z/Full_Size_Render.jpg)
+### Timesheet
+![](https://s17.postimg.org/ljyfrd5tr/FullSizeRender_3.jpg)
+![](https://s17.postimg.org/ocrnbe667/FullSizeRender.jpg)
