@@ -56,8 +56,8 @@ Timesheet
 Mockups
 
 Logs
-![Main Group]([https://postimg.org/image/3v6ozqu2j/][img]https://s17.postimg.org/3v6ozqu2j/Full_Size_Render_2.jpg)
+![](https://postimg.org/image/3v6ozqu2j/][img]https://s17.postimg.org/3v6ozqu2j/Full_Size_Render_2.png)
 
 Timesheet
-![Main Group](https://postimg.org/image/wjjn2yw8r/][img]https://s17.postimg.org/wjjn2yw8r/Full_Size_Render_3.jpg)
-![Main Group](https://postimg.org/image/mxq2mo52z/][img]https://s17.postimg.org/mxq2mo52z/Full_Size_Render.jpg)
+![](https://postimg.org/image/wjjn2yw8r/][img]https://s17.postimg.org/wjjn2yw8r/Full_Size_Render_3.jpg)
+![](https://postimg.org/image/mxq2mo52z/][img]https://s17.postimg.org/mxq2mo52z/Full_Size_Render.jpg)
