@@ -10,3 +10,16 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 * El campo de nombre y apellido del empleado debe siempre coincidir con el campo nombre y apellido de su usuario asignado.
 * La disponibilidad de todas las acciones de los catálogos dependerán si el usuario en cuestión tiene el permiso para realizar esa acción.
 * La fotos son deseables pero no indispensables.
+
+## Mockups
+### Tipo de Recurso (Editar/Agregar)
+![assetresourcetypecreateform](https://cloud.githubusercontent.com/assets/11744752/20103320/13b08cb0-a58f-11e6-8a42-b6a2b79523cd.png)
+
+### Tipo de Recurso (Listar)
+![assetresourcetypelist](https://cloud.githubusercontent.com/assets/11744752/20103324/19d66fc4-a58f-11e6-81a0-ae1c45da633f.png)
+
+### Equipo de Trabajo (Agregar/Editar)
+![assetteamcreateform](https://cloud.githubusercontent.com/assets/11744752/20103326/1d98a5a0-a58f-11e6-9287-c21328021fea.png)
+
+### Equipo de Trabajo (Listar)
+![assetteamlist](https://cloud.githubusercontent.com/assets/11744752/20103330/2008d044-a58f-11e6-9485-0618a0a862e9.png)
