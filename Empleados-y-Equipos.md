@@ -23,3 +23,15 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 
 ### Equipo de Trabajo (Listar)
 ![assetteamlist](https://cloud.githubusercontent.com/assets/11744752/20103330/2008d044-a58f-11e6-9485-0618a0a862e9.png)
+
+### Cliente (Agregar)
+[[images/crear-cliente.png]]
+
+### Cliente (Ver detalle)
+[[images/ver-cliente.png]]
+
+### Cliente (Listar)
+[[images/listar-clientes.png]]
+
+### Orden de compra (Agregar)
+[[images/crear-orden-compra.png]]
