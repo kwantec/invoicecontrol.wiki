@@ -12,6 +12,13 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 * La fotos son deseables pero no indispensables.
 
 ## Mockups
+
+### Empleado (Editar/Agregar)
+![employeeform](https://cloud.githubusercontent.com/assets/11744752/20122425/2d154422-a5dd-11e6-81d3-bf0de2930063.png)
+
+### Empleado (Listar)
+![employeelist](https://cloud.githubusercontent.com/assets/11744752/20122424/2cfb387a-a5dd-11e6-9346-51d810c22d82.png)
+
 ### Tipo de Recurso (Editar/Agregar)
 ![assetresourcetypecreateform](https://cloud.githubusercontent.com/assets/11744752/20103320/13b08cb0-a58f-11e6-8a42-b6a2b79523cd.png)
 
