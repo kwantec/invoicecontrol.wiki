@@ -145,6 +145,7 @@ var email_match = [/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/,
 var clientSchema = new Schema({
 	name:String,
 	contact:{
+		name: String
 		officePhone: String
 		cellPhone: String,
 		email: String
