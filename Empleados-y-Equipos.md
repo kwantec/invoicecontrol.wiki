@@ -197,7 +197,7 @@ var Schema = mongoose.Schema;
 
 var resourceTypeSchema = new Schema({
 	name:String,
-	rate: [{
+	rates: [{
 		level: Number,
 		name: String,
 		description: String,
