@@ -11,6 +11,34 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 * La disponibilidad de todas las acciones de los catálogos dependerán si el usuario en cuestión tiene el permiso para realizar esa acción.
 * La fotos son deseables pero no indispensables.
 
+## Permisos
+* employee.create
+* employee.update
+* employee.view
+* employee.list
+* employee.delete
+* client.create
+* client.update
+* client.view
+* client.list
+* client.delete
+* team.create
+* team.update
+* team.view
+* team.list
+* team.delete
+* resourceType.create
+* resourceType.update
+* resourceType.view
+* resourceType.list
+* resourceType.delete
+* purchaseOrder.create
+* purchaseOrder.update
+* purchaseOrder.view
+* purchaseOrder.list
+* purchaseOrder.delete
+
+
 ## Mockups
 
 ### Empleado (Editar/Agregar)
