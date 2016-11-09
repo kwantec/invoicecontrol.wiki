@@ -1,4 +1,4 @@
-# Modulo de Empleados y Equipos de Trabajo.
+``# Modulo de Empleados y Equipos de Trabajo.
 
 ## Requerimientos.
 
@@ -46,7 +46,8 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 ##Modelos
 
 ###Employee
-`var mongoose = require("mongoose");
+```javascript
+var mongoose = require("mongoose");
 var Schema = mongoose.Schema;
 
 var employeeSchema = new Schema({
@@ -70,4 +71,5 @@ var employeeSchema = new Schema({
 { timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' }
  });
 
-mongoose.model("Employee", employeeSchema);`
+mongoose.model("Employee", employeeSchema);
+```
