@@ -45,7 +45,7 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 
 ##Modelos
 
-###Employee
+###Empleado
 ```javascript
 var mongoose = require("mongoose");
 var Schema = mongoose.Schema;
@@ -72,4 +72,114 @@ var employeeSchema = new Schema({
  });
 
 mongoose.model("Employee", employeeSchema);
+```
+
+###Equipo de Trabajo
+```javascript
+var mongoose = require("mongoose");
+var Schema = mongoose.Schema;
+
+var workTeamSchema = new Schema({
+    name: String,
+    description: String,
+    leader: {
+    	name:String,
+    	phone:String,
+    	office:String,
+    	cellphone:String,
+    	email:String
+    },
+    architect : {
+    	name:String,
+    	phone:String,
+    	office:String,
+    	cellphone:String,
+    	email:String
+    },
+    technologies: [String],
+    employees: [{type: mongoose.Schema.Types.ObjectId, ref: 'Employee'}],
+    employeeLeader: {type: mongoose.Schema.Types.ObjectId, ref: 'Employee'}
+
+},
+{ timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' } }
+);
+
+mongoose.model("TeamWork", workTeamSchema);
+```
+
+###Cliente
+```javascript
+var mongoose = require("mongoose");
+var Schema = mongoose.Schema;
+var email_match = [/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/,
+    "Invalid Email"];
+
+var clientSchema = new Schema({
+	name:String,
+	contact:{
+		officePhone: String
+		cellPhone: String,
+		email: String
+	},
+	address : {
+		city: String,
+		state:String,
+		country:String,
+		zipCode:String,
+		street: String,
+		colony: String,
+		lot: String,
+		crosses: String
+	},
+	taxId: String,
+	phone: String,
+	email: {type: String, required: "Write your email", match: email_match},
+	url:String,
+	workTeams: [{type: mongoose.Schema.Types.ObjectId, ref: 'WorkTeam'}]
+	purchaseOrders: [{type: mongoose.Schema.Types.ObjectId, ref: 'PurchaseOrder'}]
+},
+{ timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' }
+ });
+
+mongoose.model("Employee", clientSchema);
+```
+
+###Orden de Compra
+```javascript
+var mongoose = require("mongoose");
+var Schema = mongoose.Schema;
+
+var purchaseOrderSchema = new Schema({
+	purchaseNumber: String,
+	name: String,
+	description: String,
+	assignedAmount: Number,
+	remainingAmount: Number
+},
+{ timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' } }
+
+);
+mongoose.model("TeamWork", purchaseOrderSchema);
+```
+
+###Tipo de Recurso
+```javascript
+var mongoose = require("mongoose");
+var Schema = mongoose.Schema;
+
+var resourceTypeSchema = new Schema({
+	name:String,
+	rate: [{
+		level: Number,
+		name: String,
+		description: String,
+		qualities: [String],
+		rate:Number
+	}]
+},
+{ timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' } }
+
+);
+
+mongoose.model("TeamWork", resourceTypeSchema);
 ```
