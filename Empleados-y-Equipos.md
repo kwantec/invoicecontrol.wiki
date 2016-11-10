@@ -132,7 +132,7 @@ var workTeamSchema = new Schema({
 { timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' } }
 );
 
-mongoose.model("TeamWork", workTeamSchema);
+mongoose.model("WorkTeam", workTeamSchema);
 ```
 
 ###Cliente
@@ -170,7 +170,7 @@ var clientSchema = new Schema({
 { timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' }
  });
 
-mongoose.model("Employee", clientSchema);
+mongoose.model("Client", clientSchema);
 ```
 
 ###Orden de Compra
@@ -188,7 +188,7 @@ var purchaseOrderSchema = new Schema({
 { timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' } }
 
 );
-mongoose.model("TeamWork", purchaseOrderSchema);
+mongoose.model("PurchaseOrder", purchaseOrderSchema);
 ```
 
 ###Tipo de Recurso
@@ -210,5 +210,5 @@ var resourceTypeSchema = new Schema({
 
 );
 
-mongoose.model("TeamWork", resourceTypeSchema);
+mongoose.model("ResourceType", resourceTypeSchema);
 ```
