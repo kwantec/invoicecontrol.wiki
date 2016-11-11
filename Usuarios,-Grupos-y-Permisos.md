@@ -65,3 +65,13 @@ LIMITACIONES:
     userId: ObjectId
   }
 ```
+
+Permisos (borrador)
+- user.create
+- user.delete
+- user.edit
+- user.update
+- group.create
+- group.delete
+- group.edit
+- permision.assign
