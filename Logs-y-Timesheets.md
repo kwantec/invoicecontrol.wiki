@@ -9,9 +9,9 @@ Este módulo se encargara de administrar los logs de los empleados en el sistema
 ## Consideraciones.
 
 Logs
-* 1. Los logs una vez registrados en el sistema no se podrán modificar por el empleado, únicamente tendrán una lista donde podrán ver las entradas que registraron.
-* 1. El sistema les debe permitir realizar una entrada de los días aunque este ya haya concluido.
-* 1. El sistema le debe mandar un mensaje de confirmación al usuario cuando este quiera guardar la actividad que realizo en un día, y este mensaje debe incluir el texto que el empleado registro.
+* Los logs una vez registrados en el sistema no se podrán modificar por el empleado, únicamente tendrán una lista donde podrán ver las entradas que registraron.
+* El sistema les debe permitir realizar una entrada de los días aunque este ya haya concluido.
+* El sistema le debe mandar un mensaje de confirmación al usuario cuando este quiera guardar la actividad que realizo en un día, y este mensaje debe incluir el texto que el empleado registro.
 
 Timesheets
 
