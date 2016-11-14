@@ -29,7 +29,7 @@ Formulario para crear o editar los datos del invoice.
 El view del invoice. Desde esta página también se puede exportar el invoice en formato PDF
 
 ## Modelo
-
+# Staff Billing
 Modelo de la tabla Staff Billing dentro del módulo de Invoice
 ```javascript
 var mongoose = require('mongoose'),
