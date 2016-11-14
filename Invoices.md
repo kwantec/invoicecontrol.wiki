@@ -16,6 +16,6 @@ Este modulo administrará las facturas(Invoices) de los integrantes de los equip
 * invoice.export
 
 ## Mockups
-![Invoice List](http://imgur.com/r9Fr4lb)
-
+![Invoce List](http://imageshack.com/a/img921/8726/3rm1o3.png)
+![Select timeSheet to invoice](http://imageshack.com/a/img921/9495/JwQ4UN.png)
 ## Modelo
