@@ -17,5 +17,15 @@ Este modulo administrará las facturas(Invoices) de los integrantes de los equip
 
 ## Mockups
 ![Invoce List](http://imageshack.com/a/img921/8726/3rm1o3.png)
+Los invoices son listados con algunos de sus datos más relevantes. Se puede seleccionar un invoice para exportarlo directamente a PDF o también se puede generar un nuevo invoice.
+
 ![Select timeSheet to invoice](http://imageshack.com/a/img921/9495/JwQ4UN.png)
+Al oprimir el botón para crear un nuevo invoice, aparecerá un modal con los timesheets registrados en el sistema. Se selecciona uno para hacer su respectivo invoice.
+
+![Invoice Form](http://imageshack.com/a/img923/5738/BxvLgR.png)
+Formulario para crear o editar los datos del invoice.
+
+![Invoice view](http://imageshack.com/a/img924/8296/fyBhE3.png)
+El view del invoice. Desde esta página también se puede exportar el invoice en formato PDF
+
 ## Modelo
