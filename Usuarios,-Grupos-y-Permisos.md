@@ -78,44 +78,44 @@ Permisos (borrador)
 
  # Definicion de rutas (borrador).
 get /permission
-{
+```{
   "module": {
     "id",
     "label": string,
     "permission": [id:,label:string]
   }
-}
+```}
 get /usergroups
 
-{
+```{
   "Id",
   name:string
   description: string
-}
+```}
 
 get /usergroups/:usergroupId
-{
+```{
   name:string,
   description: string,
   users:[{username,name,lastname}],
   yel resto de usergroup usando populate.
-}
+```}
 
 delete /usergroups/:usergroupId
-200 message: ok
+```200 message: ok
 post /usergroups
-{
+```{
   name:string,
   description: string,
   y los permisos.
-}
+```}
 put /usergroups/:usergroupId
-{
+```{
   name:string,
   description: string,
   users:[{id,username,name,lastname}],
   y los permisos.
-}
+```}
 
 post /usergroup/addnewuser
  nota: validar la existencia del id del usuario para crearlo de ser necesario.
