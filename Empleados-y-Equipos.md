@@ -38,6 +38,34 @@ Este módulo se encargará de Administrar la mayoría de las entidades del siste
 * purchaseOrder.list
 * purchaseOrder.delete
 
+| Permiso       | Nombre        | Clave | Descripcion |
+| ------------- | ------------- | ----- | ----------- |
+|employee.create| Crear recurso | EMP_CRE| Crea un recurso |
+|employee.update| Actualizar recurso|EMP_UPT| Actualiza un recurso | 
+|employee.view  | Ver recurso| EMP_DET | Ver detalle de recurso |
+|employee.list  | Ver recursos| EMP_LST | Ver lista de empleados |
+|employee.delete| Borrar recurso | EMP_DEL | Borra un recurso |
+|client.create| Crear recurso | CLT_CRE| Crea un recurso |
+|client.update| Actualizar recurso|CLT_UPT| Actualiza un recurso | 
+|client.view  | Ver recurso| CLT_DET | Ver detalle de recurso |
+|client.list  | Ver recursos| CLT_LST | Ver lista de clientes|
+|client.delete| Borrar recurso | CLT_DEL | Borra un recurso |
+|team.create| Crear recurso | TEAM_CRE| Crea un recurso |
+|team.update| Actualizar recurso|TEAM_UPT| Actualiza un recurso | 
+|team.view  | Ver recurso| TEAM_DET | Ver detalle de recurso |
+|team.list  | Ver recursos| TEAM_LST | Ver lista de equipos de trabajo|
+|team.delete| Borrar recurso | TEAM_DEL | Borra un recurso |
+|resourceType.create| Crear recurso | RSRT_CRE| Crea un recurso |
+|resourceType.update| Actualizar recurso|RSRT_UPT| Actualiza un recurso | 
+|resourceType.view  | Ver recurso| RSRT_DET | Ver detalle de recurso |
+|resourceType.list  | Ver recursos| RSRT_LST | Ver lista de tipos de recurso|
+|resourceType.delete| Borrar recurso | RSRT_DEL | Borra un recurso |
+|purchaseOrder.create| Crear recurso | PROR_CRE| Crea un orden de compra|
+|purchaseOrder.update| Actualizar recurso|PROR_UPT| Actualiza un ordenes de compra| 
+|purchaseOrder.view  | Ver recurso| PROR_DET | Ver detalle de ordenes de compra|
+|purchaseOrder.list  | Ver recursos| PROR_LST | Ver lista de ordenes de compra|
+|purchaseOrder.delete| Borrar recurso | PROR_DEL | Borra un orden de compra|
+
 ## Mockups
 
 ### Empleado (Editar/Agregar)
