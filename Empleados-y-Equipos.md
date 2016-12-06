@@ -225,13 +225,13 @@ var Schema = mongoose.Schema;
 
 var resourceTypeSchema = new Schema({
 	name:String,
-	rates: [{
+	rate: {
 		level: Number,
 		name: String,
 		description: String,
 		qualities: [String],
 		rate:Number
-	}]
+	}
 },
 { timestamps: {createdAt: 'created_at', updatedAt: 'updated_at', deleteAt: 'delete_at' } }
 
